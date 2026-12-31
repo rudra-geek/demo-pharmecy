@@ -1,0 +1,10 @@
+[
+  {"id":1,"name":"Paracetamol 500 mg","brand":"Cipmol","composition":"Paracetamol 500 mg","pack":"10 × 10 tablets","stock":250,"unit":"strips","expiry":"Apr 2028","status":"In Stock","category":"Pain Relief"},
+  {"id":2,"name":"Amoxicillin 500 mg","brand":"Moxikind","composition":"Amoxicillin 500 mg","pack":"10 × 10 capsules","stock":120,"unit":"strips","expiry":"Jan 2028","status":"In Stock","category":"Antibiotics"},
+  {"id":3,"name":"Pantoprazole 40 mg","brand":"Pantocid","composition":"Pantoprazole 40 mg","pack":"10 × 15 tablets","stock":48,"unit":"strips","expiry":"Jun 2027","status":"Low Stock","category":"Digestive Care"},
+  {"id":4,"name":"Cetirizine 10 mg","brand":"Cetzine","composition":"Cetirizine 10 mg","pack":"10 × 10 tablets","stock":300,"unit":"strips","expiry":"May 2028","status":"In Stock","category":"Cold & Flu"},
+  {"id":5,"name":"Dolo 650 mg","brand":"Dolo","composition":"Paracetamol 650 mg","pack":"15 tablets","stock":0,"unit":"strips","expiry":"—","status":"Out of Stock","category":"Pain Relief"},
+  {"id":6,"name":"Azithromycin 500 mg","brand":"Azithral","composition":"Azithromycin 500 mg","pack":"3 tablets","stock":76,"unit":"strips","expiry":"Nov 2027","status":"In Stock","category":"Antibiotics"},
+  {"id":7,"name":"ORS Powder","brand":"Electral","composition":"Oral Rehydration Salts","pack":"21.8 g sachet","stock":18,"unit":"boxes","expiry":"Aug 2027","status":"Low Stock","category":"Wellness"},
+  {"id":8,"name":"Vitamin C 500 mg","brand":"Limcee","composition":"Ascorbic Acid 500 mg","pack":"15 tablets","stock":0,"unit":"strips","expiry":"—","status":"Out of Stock","category":"Wellness"}
+]
